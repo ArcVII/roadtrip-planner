@@ -1,0 +1,169 @@
+# data/climate_baselines.yml
+
+ES:
+  1:  { avg_temp_c: 8,  daylight_hours: 9,  rain_chance: "medium" }
+  2:  { avg_temp_c: 10, daylight_hours: 10, rain_chance: "medium" }
+  3:  { avg_temp_c: 13, daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 16, daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 20, daylight_hours: 14, rain_chance: "low" }
+  6:  { avg_temp_c: 24, daylight_hours: 15, rain_chance: "low" }
+  7:  { avg_temp_c: 27, daylight_hours: 15, rain_chance: "low" }
+  8:  { avg_temp_c: 27, daylight_hours: 14, rain_chance: "low" }
+  9:  { avg_temp_c: 24, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 18, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 13, daylight_hours: 10, rain_chance: "medium" }
+  12: { avg_temp_c: 9,  daylight_hours: 9,  rain_chance: "medium" }
+
+PT:
+  1:  { avg_temp_c: 10, daylight_hours: 9,  rain_chance: "medium" }
+  2:  { avg_temp_c: 11, daylight_hours: 10, rain_chance: "medium" }
+  3:  { avg_temp_c: 13, daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 15, daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 18, daylight_hours: 14, rain_chance: "low" }
+  6:  { avg_temp_c: 21, daylight_hours: 15, rain_chance: "low" }
+  7:  { avg_temp_c: 24, daylight_hours: 15, rain_chance: "low" }
+  8:  { avg_temp_c: 24, daylight_hours: 14, rain_chance: "low" }
+  9:  { avg_temp_c: 22, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 18, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 14, daylight_hours: 10, rain_chance: "medium" }
+  12: { avg_temp_c: 11, daylight_hours: 9,  rain_chance: "medium" }
+
+FR:
+  1:  { avg_temp_c: 5,  daylight_hours: 9,  rain_chance: "medium" }
+  2:  { avg_temp_c: 6,  daylight_hours: 10, rain_chance: "medium" }
+  3:  { avg_temp_c: 9,  daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 12, daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 16, daylight_hours: 14, rain_chance: "medium" }
+  6:  { avg_temp_c: 19, daylight_hours: 15, rain_chance: "medium" }
+  7:  { avg_temp_c: 22, daylight_hours: 15, rain_chance: "medium" }
+  8:  { avg_temp_c: 22, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 19, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 14, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 9,  daylight_hours: 10, rain_chance: "medium" }
+  12: { avg_temp_c: 6,  daylight_hours: 9,  rain_chance: "medium" }
+
+IT:
+  1:  { avg_temp_c: 6,  daylight_hours: 9,  rain_chance: "medium" }
+  2:  { avg_temp_c: 7,  daylight_hours: 10, rain_chance: "medium" }
+  3:  { avg_temp_c: 10, daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 13, daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 18, daylight_hours: 14, rain_chance: "low" }
+  6:  { avg_temp_c: 22, daylight_hours: 15, rain_chance: "low" }
+  7:  { avg_temp_c: 25, daylight_hours: 15, rain_chance: "low" }
+  8:  { avg_temp_c: 25, daylight_hours: 14, rain_chance: "low" }
+  9:  { avg_temp_c: 21, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 16, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 10, daylight_hours: 10, rain_chance: "medium" }
+  12: { avg_temp_c: 7,  daylight_hours: 9,  rain_chance: "medium" }
+
+DE:
+  1:  { avg_temp_c: 1,  daylight_hours: 8,  rain_chance: "medium" }
+  2:  { avg_temp_c: 2,  daylight_hours: 9,  rain_chance: "medium" }
+  3:  { avg_temp_c: 5,  daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 9,  daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 13, daylight_hours: 14, rain_chance: "medium" }
+  6:  { avg_temp_c: 17, daylight_hours: 16, rain_chance: "medium" }
+  7:  { avg_temp_c: 19, daylight_hours: 16, rain_chance: "medium" }
+  8:  { avg_temp_c: 19, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 15, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 10, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 5,  daylight_hours: 9,  rain_chance: "medium" }
+  12: { avg_temp_c: 2,  daylight_hours: 8,  rain_chance: "medium" }
+
+NL:
+  1:  { avg_temp_c: 3,  daylight_hours: 8,  rain_chance: "high" }
+  2:  { avg_temp_c: 3,  daylight_hours: 9,  rain_chance: "high" }
+  3:  { avg_temp_c: 6,  daylight_hours: 11, rain_chance: "high" }
+  4:  { avg_temp_c: 9,  daylight_hours: 13, rain_chance: "high" }
+  5:  { avg_temp_c: 13, daylight_hours: 15, rain_chance: "medium" }
+  6:  { avg_temp_c: 16, daylight_hours: 16, rain_chance: "medium" }
+  7:  { avg_temp_c: 18, daylight_hours: 16, rain_chance: "medium" }
+  8:  { avg_temp_c: 18, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 15, daylight_hours: 13, rain_chance: "high" }
+  10: { avg_temp_c: 11, daylight_hours: 11, rain_chance: "high" }
+  11: { avg_temp_c: 7,  daylight_hours: 9,  rain_chance: "high" }
+  12: { avg_temp_c: 4,  daylight_hours: 8,  rain_chance: "high" }
+
+BE:
+  1:  { avg_temp_c: 3,  daylight_hours: 8,  rain_chance: "high" }
+  2:  { avg_temp_c: 4,  daylight_hours: 9,  rain_chance: "high" }
+  3:  { avg_temp_c: 7,  daylight_hours: 11, rain_chance: "high" }
+  4:  { avg_temp_c: 10, daylight_hours: 13, rain_chance: "high" }
+  5:  { avg_temp_c: 14, daylight_hours: 15, rain_chance: "medium" }
+  6:  { avg_temp_c: 17, daylight_hours: 16, rain_chance: "medium" }
+  7:  { avg_temp_c: 19, daylight_hours: 16, rain_chance: "medium" }
+  8:  { avg_temp_c: 19, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 16, daylight_hours: 13, rain_chance: "high" }
+  10: { avg_temp_c: 11, daylight_hours: 11, rain_chance: "high" }
+  11: { avg_temp_c: 7,  daylight_hours: 9,  rain_chance: "high" }
+  12: { avg_temp_c: 4,  daylight_hours: 8,  rain_chance: "high" }
+
+LU:
+  1:  { avg_temp_c: 2,  daylight_hours: 8,  rain_chance: "medium" }
+  2:  { avg_temp_c: 3,  daylight_hours: 9,  rain_chance: "medium" }
+  3:  { avg_temp_c: 6,  daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 9,  daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 13, daylight_hours: 15, rain_chance: "medium" }
+  6:  { avg_temp_c: 16, daylight_hours: 16, rain_chance: "medium" }
+  7:  { avg_temp_c: 18, daylight_hours: 16, rain_chance: "medium" }
+  8:  { avg_temp_c: 18, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 15, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 10, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 6,  daylight_hours: 9,  rain_chance: "medium" }
+  12: { avg_temp_c: 3,  daylight_hours: 8,  rain_chance: "medium" }
+
+CH:
+  1:  { avg_temp_c: -1, daylight_hours: 8,  rain_chance: "medium" }
+  2:  { avg_temp_c: 0,  daylight_hours: 9,  rain_chance: "medium" }
+  3:  { avg_temp_c: 4,  daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 8,  daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 12, daylight_hours: 15, rain_chance: "medium" }
+  6:  { avg_temp_c: 16, daylight_hours: 16, rain_chance: "medium" }
+  7:  { avg_temp_c: 18, daylight_hours: 16, rain_chance: "medium" }
+  8:  { avg_temp_c: 18, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 14, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 9,  daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 4,  daylight_hours: 9,  rain_chance: "medium" }
+  12: { avg_temp_c: 0,  daylight_hours: 8,  rain_chance: "medium" }
+
+AT:
+  1:  { avg_temp_c: 0,  daylight_hours: 8,  rain_chance: "medium" }
+  2:  { avg_temp_c: 1,  daylight_hours: 9,  rain_chance: "medium" }
+  3:  { avg_temp_c: 5,  daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 9,  daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 13, daylight_hours: 15, rain_chance: "medium" }
+  6:  { avg_temp_c: 17, daylight_hours: 16, rain_chance: "medium" }
+  7:  { avg_temp_c: 19, daylight_hours: 16, rain_chance: "medium" }
+  8:  { avg_temp_c: 19, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 15, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 10, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 5,  daylight_hours: 9,  rain_chance: "medium" }
+  12: { avg_temp_c: 1,  daylight_hours: 8,  rain_chance: "medium" }
+
+AD:
+  1:  { avg_temp_c: 1,  daylight_hours: 9,  rain_chance: "medium" }
+  2:  { avg_temp_c: 2,  daylight_hours: 10, rain_chance: "medium" }
+  3:  { avg_temp_c: 5,  daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 8,  daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 12, daylight_hours: 14, rain_chance: "medium" }
+  6:  { avg_temp_c: 16, daylight_hours: 15, rain_chance: "medium" }
+  7:  { avg_temp_c: 19, daylight_hours: 15, rain_chance: "medium" }
+  8:  { avg_temp_c: 19, daylight_hours: 14, rain_chance: "medium" }
+  9:  { avg_temp_c: 15, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 10, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 5,  daylight_hours: 10, rain_chance: "medium" }
+  12: { avg_temp_c: 2,  daylight_hours: 9,  rain_chance: "medium" }
+
+MC:
+  1:  { avg_temp_c: 9,  daylight_hours: 9,  rain_chance: "medium" }
+  2:  { avg_temp_c: 10, daylight_hours: 10, rain_chance: "medium" }
+  3:  { avg_temp_c: 12, daylight_hours: 11, rain_chance: "medium" }
+  4:  { avg_temp_c: 14, daylight_hours: 13, rain_chance: "medium" }
+  5:  { avg_temp_c: 18, daylight_hours: 14, rain_chance: "medium" }
+  6:  { avg_temp_c: 21, daylight_hours: 15, rain_chance: "low" }
+  7:  { avg_temp_c: 24, daylight_hours: 15, rain_chance: "low" }
+  8:  { avg_temp_c: 24, daylight_hours: 14, rain_chance: "low" }
+  9:  { avg_temp_c: 21, daylight_hours: 13, rain_chance: "medium" }
+  10: { avg_temp_c: 17, daylight_hours: 11, rain_chance: "medium" }
+  11: { avg_temp_c: 13, daylight_hours: 10, rain_chance: "medium" }
+  12: { avg_temp_c: 10, daylight_hours: 9,  rain_chance: "medium" }

@@ -1,0 +1,49 @@
+# data/fuel_baselines.yml
+
+ES:
+  petrol_eur_per_liter: 1.70
+  diesel_eur_per_liter: 1.60
+
+FR:
+  petrol_eur_per_liter: 1.80
+  diesel_eur_per_liter: 1.70
+
+PT:
+  petrol_eur_per_liter: 1.85
+  diesel_eur_per_liter: 1.75
+
+IT:
+  petrol_eur_per_liter: 1.90
+  diesel_eur_per_liter: 1.80
+
+DE:
+  petrol_eur_per_liter: 1.80
+  diesel_eur_per_liter: 1.70
+
+NL:
+  petrol_eur_per_liter: 2.00
+  diesel_eur_per_liter: 1.85
+
+BE:
+  petrol_eur_per_liter: 1.85
+  diesel_eur_per_liter: 1.75
+
+LU:
+  petrol_eur_per_liter: 1.65
+  diesel_eur_per_liter: 1.55
+
+CH:
+  petrol_eur_per_liter: 1.95
+  diesel_eur_per_liter: 1.85
+
+AT:
+  petrol_eur_per_liter: 1.75
+  diesel_eur_per_liter: 1.65
+
+AD:
+  petrol_eur_per_liter: 1.40
+  diesel_eur_per_liter: 1.30
+
+MC:
+  petrol_eur_per_liter: 1.90
+  diesel_eur_per_liter: 1.80

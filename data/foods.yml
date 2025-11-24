@@ -1,0 +1,141 @@
+# data/foods.yml
+
+ES:
+  general:
+    - "Tapas and raciones in local bars (budget to mid-range, €)."
+    - "Menu del día (set lunch menus, good value, €)."
+    - "Paella-style rice dishes on the coast (mid-range, €€)."
+    - "Churros con chocolate in cafés (budget, €)."
+  Barcelona:
+    - "Seafood and rice dishes in Barceloneta (mid to high, €€–€€€)."
+    - "Tapas in El Born and Gràcia neighbourhoods (budget to mid, €–€€)."
+    - "Vermouth and small plates in neighbourhood bodegas (budget to mid, €–€€)."
+  Madrid:
+    - "Tapas crawl around La Latina and Lavapiés (budget to mid, €–€€)."
+    - "Cocido madrileño (hearty stew, mid-range, €€)."
+    - "Calamari sandwiches near Plaza Mayor (budget, €)."
+  Valencia:
+    - "Traditional paella valenciana near Albufera (mid-range, €€)."
+    - "Horchata and fartons in local horchaterías (budget, €)."
+
+PT:
+  general:
+    - "Pastéis de nata and coffee in cafés (budget, €)."
+    - "Fresh grilled fish in coastal taverns (mid-range, €€)."
+    - "Bacalhau (salt cod) dishes in traditional restaurants (mid-range, €€)."
+  Lisbon:
+    - "Petiscos (Portuguese tapas) in Bairro Alto and Cais do Sodré (mid-range, €€)."
+    - "Seafood rice and grilled fish in Cacilhas or along the Tagus (mid to high, €€–€€€)."
+  Porto:
+    - "Francesinha sandwich in local cervejarias (mid-range, €€)."
+    - "Port wine tastings in Vila Nova de Gaia cellars (mid-range, €€)."
+
+FR:
+  general:
+    - "Baguette sandwiches and pastries from boulangeries (budget, €)."
+    - "Bistro three-course menus (entrée-plat-dessert, mid-range, €€)."
+    - "Regional cheeses and charcuterie boards with wine (mid to high, €€–€€€)."
+    - "Seafood and Mediterranean dishes along the southern coast (mid to high, €€–€€€)."
+  Paris:
+    - "Café terraces with croissants and coffee (budget to mid, €–€€)."
+    - "Classic bistros serving steak-frites and duck confit (mid-range, €€)."
+    - "Wine bars with small plates around Le Marais or Saint-Germain (mid to high, €€–€€€)."
+  Nice:
+    - "Socca, pissaladière and niçoise specialties in the old town (budget to mid, €–€€)."
+    - "Seafood along the Promenade des Anglais (mid to high, €€–€€€)."
+  Lyon:
+    - "Traditional bouchons with hearty Lyonnais cuisine (mid-range, €€)."
+  Marseille:
+    - "Bouillabaisse and grilled fish in Vieux-Port restaurants (high, €€€)."
+    - "Street-food panisse and fougasse in neighborhood bakeries (budget, €)."
+  Toulouse:
+    - "Cassoulet and duck dishes in brasseries (mid-range, €€)."
+    - "Bistros and wine bars around Capitole and Carmes (mid-range, €€)."
+
+IT:
+  general:
+    - "Regional pasta dishes in family-run trattorie (mid-range, €€)."
+    - "Neapolitan-style pizza or al taglio slices (budget to mid, €–€€)."
+    - "Gelato from artisanal gelaterie (budget, €)."
+    - "Espresso at the bar counter (very budget, €)."
+  Rome:
+    - "Cacio e pepe and carbonara in Trastevere trattorie (mid-range, €€)."
+    - "Pizza al taglio and supplì as street food (budget, €)."
+  Florence:
+    - "Bistecca alla fiorentina in classic trattorie (high, €€€)."
+    - "Tuscan soups and crostini in wine bars (mid-range, €€)."
+  Milan:
+    - "Risotto alla milanese and aperitivo buffets (mid to high, €€–€€€)."
+  Genova:
+    - "Pesto genovese with trofie or trenette in trattorie (mid-range, €€)."
+    - "Focaccia Genovese from local bakeries (budget, €)."
+
+DE:
+  general:
+    - "Sausages, currywurst and street snacks from Imbiss stands (budget, €)."
+    - "Hearty meat dishes with potatoes and cabbage (mid-range, €€)."
+    - "Local beers in Brauhäuser and beer gardens (budget to mid, €–€€)."
+  Berlin:
+    - "Currywurst and döner kebab as late-night staples (budget, €)."
+    - "Modern German and international cuisine in Kreuzberg/Neukölln (mid-range, €€)."
+  Munich:
+    - "Traditional Bavarian dishes and beer in beer gardens (mid-range, €€)."
+
+NL:
+  general:
+    - "Pannenkoeken (Dutch pancakes) in cafés (mid-range, €€)."
+    - "Street fries with sauces from snack bars (budget, €)."
+    - "Herring and other seafood snacks near markets (budget, €)."
+  Amsterdam:
+    - "Canal-side cafés with simple Dutch and international dishes (mid-range, €€)."
+    - "Indonesian rijsttafel in classic restaurants (mid to high, €€–€€€)."
+
+BE:
+  general:
+    - "Belgian fries with sauces from friteries (budget, €)."
+    - "Moules-frites and seafood in brasseries (mid-range, €€)."
+    - "Belgian beer and abbey ales in local bars (budget to mid, €–€€)."
+    - "Waffles with toppings in city centres (budget, €)."
+  Brussels:
+    - "Moules-frites and carbonnade flamande in classic brasseries (mid-range, €€)."
+    - "Beer bars around the old town offering wide selections (mid-range, €€)."
+  Bruges:
+    - "Canal-side restaurants with Flemish dishes (mid-range, €€)."
+
+LU:
+  general:
+    - "Mix of French and German-influenced cuisine in brasseries (mid to high, €€–€€€)."
+    - "Business-lunch menus in city-centre restaurants (mid-range, €€)."
+  Luxembourg:
+    - "Local dishes like judd mat gaardebounen in traditional restaurants (mid to high, €€–€€€)."
+
+CH:
+  general:
+    - "Cheese fondue and raclette in alpine restaurants (mid to high, €€–€€€)."
+    - "Rösti and simple Swiss-German dishes (mid-range, €€)."
+    - "Bakery sandwiches and pastries (budget, €)."
+  Zurich:
+    - "Lakeside cafés and modern Swiss cuisine (high, €€€)."
+  Geneva:
+    - "Fondue and lake-fish dishes in old town and lakeside restaurants (mid to high, €€–€€€)."
+
+AT:
+  general:
+    - "Schnitzel and potato salads in Gasthäuser (mid-range, €€)."
+    - "Hearty stews and dumpling dishes (mid-range, €€)."
+    - "Cakes and coffee in traditional cafés (budget to mid, €–€€)."
+  Vienna:
+    - "Wiener schnitzel in classic Beisl restaurants (mid-range, €€)."
+    - "Sachertorte and pastries in historic cafés (mid-range, €€)."
+  Salzburg:
+    - "Austrian classics in old town restaurants with alpine views (mid-range, €€)."
+
+AD:
+  general:
+    - "Mountain-style Catalan and French-influenced dishes (mid-range, €€)."
+    - "Hearty stews and grilled meats in mountain lodges (mid-range, €€)."
+
+MC:
+  general:
+    - "Upscale Mediterranean cuisine with seafood and fine wines (high, €€€–€€€€)."
+    - "Café terraces in Monte Carlo with light plates and drinks (high, €€€)."
